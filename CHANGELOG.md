@@ -1,5 +1,20 @@
 # Changelog
 
+## v2.0.4 - randomizer capacity items, cartridge save layout
+
+### Fixed
+
+- **Randomizer seeds without Bomb Bags or Wallets** (issue #25): the `.logic`
+  parser dropped empty directive fields, so the start-capacity dropdowns
+  defaulted to a label and the logic took those items as owned. Seeds from
+  2.0.0 - 2.0.3 still regenerate identically and get the missing items on load.
+- **Dog food** is awarded as the quest item instead of an empty Bottle.
+- **Stockwell's shelves** follow their randomizer check, not the inventory.
+- **Save layout** (issue #19): `flags`, `dungeonKeys`, `dungeonItems` and
+  `dungeonWarps` were one byte early (0x25B instead of 0x25C). Old slots and
+  autosaves are converted on load; the original file is kept as
+  `tmc.sav.pre-2.0.4`. Older versions misread converted saves.
+
 ## v2.0.3 - Leever crash
 
 ### Fixed

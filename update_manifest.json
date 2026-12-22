@@ -1,13 +1,15 @@
 {
   "schema": 1,
-  "version": "2.0.3",
+  "version": "2.0.4",
   "channel": "stable",
-  "nro_url": "https://github.com/Alexgg1014/The-Legend-of-Zelda-The-Minish-Cap-Alek-s-Ultimate-NX-Edition/releases/download/v2.0.3/tmc_aleks_ultimate_nx.nro",
-  "nro_sha256": "5a9b46e20a7e34e80b240792f7e284d7a0716059684fe48217c2e5b7c72cdbe8",
-  "nro_size": 14915251,
+  "nro_url": "https://github.com/Alexgg1014/The-Legend-of-Zelda-The-Minish-Cap-Alek-s-Ultimate-NX-Edition/releases/download/v2.0.4/tmc_aleks_ultimate_nx.nro",
+  "nro_sha256": "60732b562db940a469f66cbe88a23c8c1c0dd5db012ef8c0c2be297560db176d",
+  "nro_size": 14919347,
   "min_updater_schema": 1,
   "changelog": [
-    "Fixed a crash with Leevers (the enemies that come out of the ground)",
-    "Includes the 2.0.2 fixes: Scissors Beetle, Moldorm, town people, Kinstone waterfalls"
+    "Randomizer: Bomb Bags and Wallets are placed; old seeds get what was missing",
+    "Saves use the cartridge layout; yours are converted on load",
+    "The original save is kept as tmc.sav.pre-2.0.4",
+    "Do not go back to an older version after saving with 2.0.4"
   ]
 }
