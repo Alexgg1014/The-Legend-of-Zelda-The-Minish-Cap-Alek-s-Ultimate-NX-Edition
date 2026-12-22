@@ -1,15 +1,13 @@
 {
   "schema": 1,
-  "version": "2.0.2",
+  "version": "2.0.3",
   "channel": "stable",
-  "nro_url": "https://github.com/Alexgg1014/The-Legend-of-Zelda-The-Minish-Cap-Alek-s-Ultimate-NX-Edition/releases/download/v2.0.2/tmc_aleks_ultimate_nx.nro",
-  "nro_sha256": "e11b6c0f04bae8cd0e7747cf6d0b63b17663bbda52bb0b56e9354c0990a4d6cf",
+  "nro_url": "https://github.com/Alexgg1014/The-Legend-of-Zelda-The-Minish-Cap-Alek-s-Ultimate-NX-Edition/releases/download/v2.0.3/tmc_aleks_ultimate_nx.nro",
+  "nro_sha256": "5a9b46e20a7e34e80b240792f7e284d7a0716059684fe48217c2e5b7c72cdbe8",
   "nro_size": 14915251,
   "min_updater_schema": 1,
   "changelog": [
-    "Scissors Beetle attacks again; Moldorm's body follows its head",
-    "Daze stars go away; Hyrule Town people, clothes and doors no longer vanish",
-    "You can enter the waterfalls opened by Kinstone fusions",
-    "Widescreen: forest light and dark-room lighting reach the right edge"
+    "Fixed a crash with Leevers (the enemies that come out of the ground)",
+    "Includes the 2.0.2 fixes: Scissors Beetle, Moldorm, town people, Kinstone waterfalls"
   ]
 }

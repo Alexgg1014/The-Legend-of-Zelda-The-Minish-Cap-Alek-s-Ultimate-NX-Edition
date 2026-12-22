@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.0.3 - Leever crash
+
+### Fixed
+
+- **DataAbort in `Leever_Move`** (GBAtemp crash log, v2.0.2): when
+  `sub_08049FDC` finds no target, `gEnemyTarget` stays NULL, but the steering
+  code still passed it to `sub_0800132C`. The GBA reads the BIOS there; the
+  port aborts. No steering update without a target.
+
 ## v2.0.2 - enemy, town and widescreen fixes
 
 ### Fixed
